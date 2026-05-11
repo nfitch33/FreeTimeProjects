@@ -1,0 +1,5 @@
+API Key = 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
+
+
+#type /send  to send the message to the AI
+#type /exit to quit
