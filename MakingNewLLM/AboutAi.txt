@@ -1,0 +1,17 @@
+Goal of this project is to make an Ai bot that can take in language and output language back.
+
+Starting goals:
+    - Learn how to get Ai to analyze a document to output information
+        This can be something as simple as "When someone asks how you are, say "Good""
+    - Next learn how to get it to process loads of information at once and predict output, like reading a table and corelating data
+        For example, most people who have a cat also prefer the color green, so predict green
+    - After that we need to learn how to get Ai to store data so it can evolve and retain information
+    - Lastly, implement a way to speak to the Ai using voice instead of text
+        once this is done, it may be possible to give it a voice so it can speak back
+
+    - Once this Ai is created, it would be best to start trying to get it to understand basic games, and then further develop it with strategic games
+        before allowing it to see computer screens
+
+Use c++ for backbone
+Use HTML for Website
+Use python for recieving and outputting information
